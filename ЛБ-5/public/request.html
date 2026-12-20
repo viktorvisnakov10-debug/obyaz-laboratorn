@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Оставить заявку · Бегемот</title>
+<link rel="stylesheet" href="cafe.css">
+<style>header nav {font-weight:600}</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">Бегемот</a>
+<nav><a href="index.html">Главная</a><a href="menu.html">Меню</a><a href="fun.html">Развлечения</a><a href="party.html">Праздники</a><a href="contacts.html">Контакты</a></nav>
+<a class="btn" href="request.html">Оставить заявку</a>
+</header>
+<main>
+<div class="inner wrap"><small>Бегемот · Воронеж</small><h1>Оставить заявку</h1><p>Можно прийти и без брони. Заявка требует подтверждения. В учебной версии используйте вымышленный номер телефона.</p></div>
+<section class="grass">
+<div class="wrap" style="--paper:#fffdf6"><h2>Обратный звонок</h2><form action="book.php" method="post"><label>Повод<select name="event"><option value="table">Столик</option><option value="room">Игровая комната</option><option value="actors">Аниматоры</option><option value="class">Мастер-классы</option><option value="party">Дни рождения</option></select></label>
+<label>Контактный телефон<input name="phone" type="tel" required maxlength="22" pattern="[+0-9 ()\-]{10,22}" placeholder="+7 000 000-00-00"></label>
+<label>Желаемая дата<input name="date" type="date" required></label>
+<label>Число гостей<input name="guests" type="number" min="1" max="30" value="3" required></label>
+<button>Отправить заявку</button></form>
+<p id="info" role="status"></p><script src="form.js"></script></div>
+</section>
+</main>
+<footer><span>Воронеж · ул. Солнечных Качелей, 7 · 10:00–21:00</span>
+<a href="contacts.html">Как нас найти</a>
+<span>Учебный проект. Кафе и контакты вымышлены.</span></footer>
+</body></html>
